@@ -1,0 +1,70 @@
+canonical_identifier: bkk:krp/KR3l0007/v1
+canonical_location: https://kanripo.org/bkk/KR3l0007/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 劉賓客嘉話錄
+  date: '2015-08-24 23:36:53.614671'
+  source:
+    repository: kanripo
+    path: KR3l0007
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3l0007_000.yaml, hash: 'sha256:da2305c796257907c313e381f41723f6fe017d61df6cbeb345a1fb33a6c1239d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3l0007_000.markers.yaml, hash: 'sha256:f25f8290ee5002ca969ee7d70dcc12632a84109970485d880f5b23fbb056d2f9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3l0007_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 1180
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0007_WYG_000-6a
+    span:
+    - body
+    - 1180
+    - 1409
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0007_WYG_000-7a
+    span:
+    - body
+    - 1409
+    - 7820
+  label: 劉賓客嘉話録
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0007_WYG_000-30a
+    span:
+    - body
+    - 7820
+    - 7891
+  label: 跋
+  type: section
+  level: 1
+hash: sha256:5ee03e93081f482a2aa990e8932e5d5c55d73af2f00745952fec7229a0817c26
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
