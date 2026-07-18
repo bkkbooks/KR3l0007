@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3l0007_000-WYG.yaml, hash: 'sha256:0580f6bab8b3b44c7cf2a6a8c75797729c8df6eaa6af41a37c4a8aa7f8d92bf2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0007_000-WYG.markers.yaml, hash: 'sha256:332405dd4bb93db2b6ae386a772666e6a398788b46a0287a9bc5002a5cd00cb1'}
+  - {seq: 0, role: markers, filename: assets/KR3l0007_000-WYG.markers.yaml, hash: 'sha256:a7c28d5400a8a41f8c94c2ea120052cb91e2ef60867e75c5db587986563f2d16'}
 table_of_contents:
 - ref:
     seq: 0
@@ -61,4 +61,4 @@ table_of_contents:
   label: 跋
   type: section
   level: 1
-hash: sha256:9d7beee319ae046d28dfe619a9c6ced57ef398fc2a198e567c1cb098b0dc75d5
+hash: sha256:57d16e7ff14dca20ee757273b0aaabe14165f8a0b780768bf731be0886f8ee4c
